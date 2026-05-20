@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "音悦"
+    },
+    {
+      "name": "notification_permission_reason",
+      "value": "用于显示音乐播放通知"
+    },
+    {
+      "name": "background_permission_reason",
+      "value": "用于后台播放音乐"
+    },
+    {
+      "name": "media_permission_reason",
+      "value": "用于读取音乐文件"
+    },
+    {
+      "name": "vibrate_permission_reason",
+      "value": "用于提供振动反馈"
+    },
+    {
+      "name": "read_media_permission_reason",
+      "value": "用于读取设备上的音乐文件"
+    },
+    {
+      "name": "write_media_permission_reason",
+      "value": "用于保存音乐文件信息"
+    },
+    {
+      "name": "read_storage_permission_reason",
+      "value": "用于访问设备存储中的音乐文件"
+    },
+    {
+      "name": "write_storage_permission_reason",
+      "value": "用于管理设备音乐文件"
+    }
+  ]
+}

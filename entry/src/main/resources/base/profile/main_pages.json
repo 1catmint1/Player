@@ -1,0 +1,10 @@
+{
+  "src": [
+    "pages/MainPage",
+    "pages/Index",
+    "pages/MusicPlayer",
+    "pages/PlayHistory",
+    "pages/Settings",
+    "pages/FilePickerTest"
+  ]
+}
