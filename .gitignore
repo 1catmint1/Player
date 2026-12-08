@@ -10,3 +10,25 @@
 /.clang-tidy
 **/.test
 /.appanalyzer
+
+# Local signing material and DevEco-generated signing configuration
+/.ohos/
+/signing/
+/material/
+/sign-config.json5
+/sign-config.local.json5
+/build-profile.local.json5
+*.p12
+*.pfx
+*.pkcs12
+*.pkcs8
+*.jks
+*.keystore
+*.p7b
+*.p7c
+*.cer
+*.crt
+*.pem
+*.key
+*.der
+*.csr
